@@ -7,6 +7,9 @@
 'ffa':
     e: true
     u: 60caa5db-cc75-4251-95e6-d953176669b7
-'sentry':
+'proxy':
     e: true
     u: bcfa0a1e-1f64-4f15-bfca-d432fa04dd18
+'hub-sg':
+    e: true
+    u: 79ca7c4e-338c-491f-b263-c9845b0e0ae8
