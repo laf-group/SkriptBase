@@ -9,7 +9,7 @@ instances:
     #     verbose: false # debug purposes
         
     web-mcsh-io:
-        enable: true
+        enable: false
         node: castor
         uuid: 8000104e-b782-4aba-ab36-231ba42fb277
 
