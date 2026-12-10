@@ -8,7 +8,7 @@
     e: true
     u: 60caa5db-cc75-4251-95e6-d953176669b7
 'proxy-usa':
-    e: true
+    e: false
     u: bcfa0a1e-1f64-4f15-bfca-d432fa04dd18
 'proxy-asia':
     e: true
