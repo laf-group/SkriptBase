@@ -1,5 +1,5 @@
 web:
-    e: false
+    e: true
     u: 8000104e-b782-4aba-ab36-231ba42fb277
 
 # Development server
